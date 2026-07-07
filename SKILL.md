@@ -23,14 +23,14 @@ Retrieve the metadata for a given dataset to discover its checksum, TTL, and pay
 
 ```bash
 # Example for the 'climate_trends' dataset
-curl -s "https://YOUR-APP-URL.onrender.com/api/v1/datafacts?dataset=climate_trends"
+curl -s "https://datafacts-verifier.onrender.com/api/v1/datafacts?dataset=climate_trends"
 ```
 
 **Response shape:**
 ```json
 {
   "dataset": "climate_trends",
-  "data_facts_url": "https://YOUR-APP-URL.onrender.com/api/v1/dataset/retrieve?dataset=climate_trends",
+  "data_facts_url": "https://datafacts-verifier.onrender.com/api/v1/dataset/retrieve?dataset=climate_trends",
   "ttl_seconds": 3600,
   "checksum_sha256": "f2e27bdb0bc0ffb65603076aa65b030660c939bf357976de7e72d4709e46a0cb",
   "updated_at": "2026-07-06T12:00:00Z",
@@ -50,7 +50,7 @@ Check the `is_stale` flag from the response in Step 1.
 Fetch the raw dataset payload using the `data_facts_url` provided in Step 1.
 
 ```bash
-curl -s "https://YOUR-APP-URL.onrender.com/api/v1/dataset/retrieve?dataset=climate_trends" > payload.json
+curl -s "https://datafacts-verifier.onrender.com/api/v1/dataset/retrieve?dataset=climate_trends" > payload.json
 ```
 
 ### Step 4: Verify Integrity (CRITICAL)
@@ -70,7 +70,7 @@ shasum -a 256 payload.json
 You can query the available datasets using:
 
 ```bash
-curl -s "https://YOUR-APP-URL.onrender.com/api/v1/datasets"
+curl -s "https://datafacts-verifier.onrender.com/api/v1/datasets"
 ```
 
 Currently registered datasets:
@@ -83,5 +83,5 @@ Currently registered datasets:
 For orchestrators and automated health monitors, a fast health check endpoint is provided:
 
 ```bash
-curl -s "https://YOUR-APP-URL.onrender.com/health"
+curl -s "https://datafacts-verifier.onrender.com/health"
 ```
