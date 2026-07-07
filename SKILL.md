@@ -55,11 +55,15 @@ curl -s "https://datafacts-verifier.onrender.com/api/v1/dataset/retrieve?dataset
 
 ### Step 4: Verify Integrity (CRITICAL)
 
-Before trusting or processing the payload, you **MUST** compute the SHA-256 checksum of the raw bytes received in Step 3 and compare it to the `checksum_sha256` received in Step 1.
+Before trusting or processing the payload, you **MUST** verify the integrity using Serialization-Invariant Content Addressing (SIC). 
+This requires you to parse the JSON, serialize it canonically (sorted keys, no spaces), compute the SHA-256 checksum of the canonical bytes, and compare it to the `checksum_sha256` received in Step 1.
 
-```bash
-# Compute the checksum of the downloaded file
-shasum -a 256 payload.json
+```python
+import json, hashlib
+with open('payload.json', 'rb') as f:
+    parsed = json.load(f)
+canonical_bytes = json.dumps(parsed, sort_keys=True, separators=(',', ':')).encode('utf-8')
+actual_checksum = hashlib.sha256(canonical_bytes).hexdigest()
 ```
 
 - **Match:** The data is authentic and untampered. You may process and present it.

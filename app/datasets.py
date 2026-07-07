@@ -25,7 +25,8 @@ def _load_file(filename: str) -> tuple[bytes, dict[str, Any]]:
     path = _DATA_DIR / filename
     raw = path.read_bytes()
     parsed: dict[str, Any] = json.loads(raw)
-    return raw, parsed
+    canonical_raw = json.dumps(parsed, sort_keys=True, separators=(",", ":")).encode("utf-8")
+    return canonical_raw, parsed
 
 
 def _sha256(data: bytes) -> str:
