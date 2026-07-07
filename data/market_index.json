@@ -1,0 +1,17 @@
+{
+  "dataset": "market_index",
+  "description": "Composite AI services market index — daily pricing and volume data for AI API providers",
+  "unit": "index_points",
+  "base_date": "2026-01-01",
+  "base_value": 1000.0,
+  "records": [
+    {"date": "2026-07-01", "open": 1842.3, "high": 1871.5, "low": 1835.0, "close": 1865.2, "volume": 28450000},
+    {"date": "2026-07-02", "open": 1865.2, "high": 1889.4, "low": 1858.1, "close": 1877.6, "volume": 31200000},
+    {"date": "2026-07-03", "open": 1877.6, "high": 1902.8, "low": 1870.3, "close": 1895.1, "volume": 29870000},
+    {"date": "2026-07-04", "open": 1895.1, "high": 1910.2, "low": 1882.7, "close": 1888.4, "volume": 22150000},
+    {"date": "2026-07-05", "open": 1888.4, "high": 1922.6, "low": 1880.9, "close": 1918.7, "volume": 35680000},
+    {"date": "2026-07-06", "open": 1918.7, "high": 1935.0, "low": 1905.3, "close": 1928.2, "volume": 33420000}
+  ],
+  "week_change_pct": 4.66,
+  "sector": "AI_Infrastructure"
+}

@@ -1,0 +1,41 @@
+{
+  "dataset": "agent_registry",
+  "description": "Sample NANDA-compatible agent registry snapshot — capability index for discoverable AI agents",
+  "schema_version": "1.0",
+  "agents": [
+    {
+      "agent_id": "agent-datafacts-001",
+      "name": "DataFacts Publisher",
+      "capabilities": ["publish_dataset", "verify_integrity", "compute_checksum"],
+      "endpoint": "https://datafacts.example.com/api/v1",
+      "trust_tier": "verified",
+      "last_seen": "2026-07-06T12:00:00Z"
+    },
+    {
+      "agent_id": "agent-registry-002",
+      "name": "NANDA Index Agent",
+      "capabilities": ["agent_discovery", "capability_matching", "registry_lookup"],
+      "endpoint": "https://index.projectnanda.org/api/v1",
+      "trust_tier": "verified",
+      "last_seen": "2026-07-06T11:45:00Z"
+    },
+    {
+      "agent_id": "agent-climate-003",
+      "name": "Climate Data Agent",
+      "capabilities": ["fetch_climate_data", "compute_anomalies", "publish_dataset"],
+      "endpoint": "https://climate.example.com/api/v1",
+      "trust_tier": "provisional",
+      "last_seen": "2026-07-05T08:30:00Z"
+    },
+    {
+      "agent_id": "agent-market-004",
+      "name": "Market Data Agent",
+      "capabilities": ["fetch_market_data", "compute_index", "publish_dataset"],
+      "endpoint": "https://market.example.com/api/v1",
+      "trust_tier": "provisional",
+      "last_seen": "2026-07-06T09:15:00Z"
+    }
+  ],
+  "total_agents": 4,
+  "registry_epoch": "2026-07-06"
+}

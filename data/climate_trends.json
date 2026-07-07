@@ -1,0 +1,21 @@
+{
+  "dataset": "climate_trends",
+  "description": "Monthly global surface temperature anomalies (°C relative to 1951-1980 baseline)",
+  "source": "NASA GISS Surface Temperature Analysis",
+  "unit": "degrees_celsius_anomaly",
+  "records": [
+    {"month": "2025-01", "anomaly": 1.22, "region": "global"},
+    {"month": "2025-02", "anomaly": 1.35, "region": "global"},
+    {"month": "2025-03", "anomaly": 1.41, "region": "global"},
+    {"month": "2025-04", "anomaly": 1.18, "region": "global"},
+    {"month": "2025-05", "anomaly": 1.29, "region": "global"},
+    {"month": "2025-06", "anomaly": 1.37, "region": "global"},
+    {"month": "2025-07", "anomaly": 1.44, "region": "global"},
+    {"month": "2025-08", "anomaly": 1.38, "region": "global"},
+    {"month": "2025-09", "anomaly": 1.31, "region": "global"},
+    {"month": "2025-10", "anomaly": 1.26, "region": "global"},
+    {"month": "2025-11", "anomaly": 1.19, "region": "global"},
+    {"month": "2025-12", "anomaly": 1.33, "region": "global"}
+  ],
+  "annual_mean_2025": 1.31
+}

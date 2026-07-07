@@ -1,0 +1,7 @@
+fastapi==0.115.12
+uvicorn[standard]==0.35.0
+pydantic==2.11.7
+httpx==0.28.1
+pytest==8.3.5
+pytest-asyncio==0.23.8
+anyio==4.9.0
