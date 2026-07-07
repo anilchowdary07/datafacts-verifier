@@ -11,7 +11,7 @@ To use this service correctly, you **MUST** follow the NANDA DataFacts verificat
 
 ## Base URL
 
-The service is deployed at: (To be deployed on Render, update base URL later)
+The service is deployed at: https://datafacts-verifier.onrender.com
 
 ## The DataFacts Verification Workflow
 
